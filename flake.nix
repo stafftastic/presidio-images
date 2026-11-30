@@ -85,7 +85,7 @@
             owner = "microsoft";
             repo = "presidio";
             rev = presidioRev;
-            hash = "sha256-k0Pjgvrah3WDSaLZc/anQG6c37k+eJ9q34nhLkes/LY=";
+            hash = "sha256-ScZy1XBgnE3a2dNqZPag7/Uq/ShjKmCn5EzT3U3+ndE=";
           };
         in
         {
